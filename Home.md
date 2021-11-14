@@ -1,3 +1,4 @@
 Структура приложения
 
-Главная страница
+
+[Главная страница](https://github.com/DICOM-team/dicom.team.wiki.git)
